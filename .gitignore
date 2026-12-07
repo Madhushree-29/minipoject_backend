@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Dataset
+dataset/
+
+# Trained models
+models/
+
+# Generated outputs
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private credentials
+.env
+.env.*
+kaggle.json
+secrets.json
+
+# IDE settings
+.vscode/
+.idea/
