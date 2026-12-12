@@ -24,3 +24,13 @@ secrets.json
 # IDE settings
 .vscode/
 .idea/
+*.zip
+backend_backup_*/
+*_backup.py
+*_error_backup.*
+backend/main_fixed.py
+*.code-workspace
+report_generator_before_*.py
+
+/ai/ai/
+/update_xai.py
