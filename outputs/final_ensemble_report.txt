@@ -1,0 +1,50 @@
+FINAL ENSEMBLE TEST EVALUATION
+
+Selected Model: Focal Ensemble B
+Total Test Images: 367
+Correct Predictions: 279
+Incorrect Predictions: 88
+Accuracy: 76.02%
+Macro Precision: 0.5979
+Macro Recall: 0.6151
+Macro F1: 0.5935
+Kappa: 0.8558
+
+Disease Stage Recall:
+No DR: 96.69%
+Mild: 51.35%
+Moderate: 63.00%
+Severe: 63.16%
+Proliferative DR: 33.33%
+
+DR Predicted No DR: 7/186
+Moderate or Worse DR Predicted Below Moderate: 22/149
+Any DR Sensitivity: 96.24%
+Moderate or Worse DR Sensitivity: 85.23%
+
+Classification Report:
+                  precision    recall  f1-score   support
+
+           No DR       0.96      0.97      0.96       181
+            Mild       0.42      0.51      0.46        37
+        Moderate       0.72      0.63      0.67       100
+          Severe       0.36      0.63      0.46        19
+Proliferative DR       0.53      0.33      0.41        30
+
+        accuracy                           0.76       367
+       macro avg       0.60      0.62      0.59       367
+    weighted avg       0.77      0.76      0.76       367
+
+Confusion Matrix:
+[[175   5   1   0   0]
+ [  6  19  12   0   0]
+ [  1  16  63  13   7]
+ [  0   2   3  12   2]
+ [  0   3   9   8  10]]
+
+LIMITATIONS:
+This is an academic research prototype.
+The model is not clinically validated.
+The test split was previously examined during earlier model evaluations.
+Model scores are not calibrated clinical confidence estimates.
+Predictions require qualified medical review.

@@ -1,0 +1,34 @@
+{
+    "model_name": "Focal Ensemble B",
+    "image_size": 300,
+    "preprocessing": "preprocessing_v3",
+    "class_names": [
+        "No DR",
+        "Mild",
+        "Moderate",
+        "Severe",
+        "Proliferative DR"
+    ],
+    "models": [
+        {
+            "name": "Focal Loss",
+            "file": "dr_model_focal_resumed.keras",
+            "weight": 0.5
+        },
+        {
+            "name": "Resolution 300",
+            "file": "dr_model_300.keras",
+            "weight": 0.25
+        },
+        {
+            "name": "EfficientNetB3",
+            "file": "dr_model_b3.keras",
+            "weight": 0.25
+        }
+    ],
+    "validation_accuracy_percent": 78.9617,
+    "test_accuracy_percent": 76.02179836512262,
+    "test_macro_f1": 0.5935032909544128,
+    "test_kappa": 0.8557739321961094,
+    "clinical_validation": false
+}
