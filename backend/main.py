@@ -6,6 +6,7 @@ from fastapi import FastAPI, File, UploadFile, HTTPException
 
 from ai.predict_final import analyze_retinal_image
 from backend.response_formatter import format_prediction_response
+from backend.prediction_storage import save_blocked_prediction
 from backend.chatbot_api import router as chatbot_router
 
 
@@ -74,7 +75,7 @@ def predict_retinal_image(file: UploadFile = File(...)):
             image_path.write_bytes(content)
 
             result = analyze_retinal_image(str(image_path))
-
+            result = save_blocked_prediction(result)
             return format_prediction_response(result)
 
     except HTTPException:
